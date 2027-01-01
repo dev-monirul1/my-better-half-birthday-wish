@@ -1,0 +1,331 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap");
+:root {
+  --ink: #35172d;
+  --rose: #e85d88;
+  --pink: #ffb6c9;
+  --cream: #fff8f5;
+  --wine: #7d234e;
+  --gold: #f4c66a;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+  overflow-x: hidden;
+}
+a {
+  text-decoration: none;
+}
+.navbar {
+  background: rgba(255, 248, 245, 0.86) !important;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 5px 30px #6b21400c;
+}
+.navbar-brand {
+  font-family: "Great Vibes", cursive;
+  font-size: 2rem;
+  color: var(--wine) !important;
+}
+.nav-link {
+  color: var(--ink) !important;
+  font-size: 0.9rem;
+  margin: 0 0.12rem;
+}
+.nav-link:hover {
+  color: var(--rose) !important;
+}
+.hero {
+  min-height: 94vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  position: relative;
+  padding: 125px 20px 80px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 20% 20%, #ffe2e9 0, transparent 30%),
+    radial-gradient(circle at 80% 70%, #f9d8e4 0, transparent 32%),
+    linear-gradient(135deg, #fff8f5, #ffeef2);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 920px;
+}
+.eyebrow {
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  color: var(--wine);
+  font-weight: 700;
+}
+.script {
+  font-family: "Great Vibes", cursive;
+  color: var(--rose);
+  font-size: clamp(3.5rem, 9vw, 7rem);
+  line-height: 1.08;
+  margin: 0.3em 0;
+}
+.hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2.2rem, 5vw, 4.8rem);
+  font-weight: 600;
+}
+.lead {
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  line-height: 1.9;
+  max-width: 780px;
+  margin: 20px auto;
+  color: #67465a;
+}
+.btn-love {
+  border: 0;
+  border-radius: 999px;
+  padding: 13px 27px;
+  color: white;
+  background: linear-gradient(110deg, #e85d88, #a83268);
+  box-shadow: 0 12px 28px #d94e7c40;
+  transition: 0.3s;
+}
+.btn-love:hover {
+  transform: translateY(-4px);
+  color: white;
+  box-shadow: 0 17px 35px #d94e7c55;
+}
+.section {
+  padding: 85px 0;
+}
+.section-title {
+  text-align: center;
+  margin: 0 auto 45px;
+  max-width: 760px;
+}
+.section-title h2 {
+  font:
+    600 clamp(2rem, 4vw, 3.2rem) "Playfair Display",
+    serif;
+}
+.section-title p {
+  font-size: 1.05rem;
+  color: #80556b;
+}
+.love-card {
+  height: 100%;
+  padding: 28px;
+  border: 1px solid #f5d7e1;
+  border-radius: 25px;
+  background: #fff;
+  box-shadow: 0 15px 50px #6b21400b;
+  transition: 0.35s;
+  color: var(--ink);
+}
+.love-card:hover {
+  transform: translateY(-8px) rotate(0.3deg);
+  box-shadow: 0 22px 55px #6b214018;
+}
+.card-icon {
+  font-size: 2rem;
+  margin-bottom: 14px;
+}
+.love-card h3 {
+  font:
+    600 1.35rem "Playfair Display",
+    serif;
+}
+.love-card p {
+  color: #79596b;
+  line-height: 1.8;
+}
+.quote {
+  font:
+    italic 1.4rem "Playfair Display",
+    serif;
+  line-height: 1.8;
+  text-align: center;
+  color: var(--wine);
+  max-width: 850px;
+  margin: 30px auto;
+}
+.soft-panel {
+  background: linear-gradient(135deg, #fff, #fff0f4);
+  border: 1px solid #f6dce5;
+  border-radius: 30px;
+  padding: clamp(25px, 5vw, 55px);
+  box-shadow: 0 20px 60px #7d234e0b;
+}
+.page-hero {
+  padding: 150px 20px 75px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 15% 20%, #ffe1e9, transparent 32%),
+    linear-gradient(135deg, #fff7f4, #ffedf2);
+}
+.page-hero h1 {
+  font:
+    600 clamp(2.5rem, 6vw, 4.5rem) "Playfair Display",
+    serif;
+}
+.page-hero p {
+  font-size: 1.1rem;
+  color: #80556b;
+}
+.footer {
+  padding: 40px 15px;
+  text-align: center;
+  background: #35172d;
+  color: #ffe9ef;
+}
+.footer .script {
+  font-size: 2.8rem;
+  margin: 0;
+}
+.footer small {
+  opacity: 0.75;
+}
+.heart {
+  position: fixed;
+  bottom: -30px;
+  z-index: 0;
+  pointer-events: none;
+  animation: floatUp linear forwards;
+  opacity: 0.7;
+}
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+.fade-up {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+.fade-up.show {
+  opacity: 1;
+  transform: none;
+}
+.sparkle {
+  position: absolute;
+  color: #e85d88;
+  animation: twinkle 2.8s ease-in-out infinite alternate;
+}
+@keyframes twinkle {
+  from {
+    opacity: 0.2;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+.timeline {
+  border-left: 2px solid #efb2c6;
+  margin-left: 15px;
+  padding-left: 28px;
+}
+.timeline-item {
+  position: relative;
+  margin: 0 0 30px;
+}
+.timeline-item:before {
+  content: "♥";
+  position: absolute;
+  left: -42px;
+  top: 0;
+  color: var(--rose);
+  background: var(--cream);
+  padding: 3px;
+}
+.big-number {
+  font:
+    600 3rem "Playfair Display",
+    serif;
+  color: var(--rose);
+}
+.reveal-box {
+  display: none;
+  margin-top: 20px;
+}
+.reveal-box.open {
+  display: block;
+  animation: pop 0.5s ease;
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.progress-wrap {
+  height: 5px;
+  background: #f5dce5;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 2000;
+}
+.progress-bar-love {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #e85d88, #f4c66a);
+}
+.memory-tile {
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(145deg, #fff, #ffe8ef);
+  border: 1px solid #f4cfdb;
+  border-radius: 24px;
+  padding: 25px;
+  transition: 0.35s;
+}
+.memory-tile:hover {
+  transform: translateY(-7px) scale(1.015);
+}
+.memory-tile span {
+  font-size: 2.2rem;
+}
+.memory-tile h3 {
+  font:
+    600 1.25rem "Playfair Display",
+    serif;
+  margin-top: 15px;
+}
+.memory-tile p {
+  color: #80556b;
+  margin: 0;
+  line-height: 1.7;
+}
+@media (max-width: 767px) {
+  .section {
+    padding: 62px 0;
+  }
+  .hero {
+    min-height: 85vh;
+  }
+  .nav-link {
+    padding: 8px 0;
+  }
+  .soft-panel {
+    border-radius: 22px;
+  }
+}
